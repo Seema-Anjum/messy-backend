@@ -1,0 +1,12 @@
+{
+  "name": "migration-backend",
+  "version": "1.0.0",
+  "description": "## Overview You've inherited a legacy user management API that works but has significant issues. Your task is to refactor and improve this codebase while maintaining its functionality.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
