@@ -18,7 +18,7 @@ This project is a complete refactor and migration of a legacy Flask-based user m
 **Architecture**
 
 - Replaced Flask backend with Express.js (Node.js)
-- Used SQLite with sqlite & sqlite3 for lightweight persistence
+- Used PostgreSQL.
 - Added modular folder structure (app.js, api.js, components/) 
 
 
@@ -54,7 +54,6 @@ Created RESTful endpoints for:
 
 **Assumptions & Trade-offs**
 
-- Used SQLite for simplicity; in production, would switch to PostgreSQL
 - Error messages shown via alerts for now; can upgrade to toast/snackbar
 - Kept styling minimal (not using Tailwind or CSS modules yet)
 
@@ -68,4 +67,4 @@ Created RESTful endpoints for:
 
 **AI Tools Used**
 
-ChatGPT: used for scaffolding, refactoring strategy, React form logic, Axios setup, and error debugging.
+ChatGPT: used for scaffolding, refactoring strategy, React form logic, Axios setup, understanding PostgreSQL and error debugging.
